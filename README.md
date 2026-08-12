@@ -1,16 +1,18 @@
-## Hi there 👋
+# Edrinson J'C
+**Cybersecurity Student | Aspiring SOC Analyst | Linux & Networking Enthusiast**
 
-<!--
-**edrinsonjavielcuevas-droid/edrinsonjavielcuevas-droid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+I am actively building a technical foundation in network infrastructure and defensive security. Coming from an academic background in mathematics and language instruction, I bring a highly analytical mindset to problem-solving and a strong focus on clear, structured technical documentation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛡️ Current Focus
+* **Certifications:** Actively studying for the Cisco CCNA (Switching, Routing, and Wireless Essentials).
+* **Environments:** Building and managing virtual network simulations primarily within Linux environments (Debian, Fedora, Mint).
+* **Security Stack:** Developing operational proficiency with Wireshark, Metasploit, and Splunk for traffic analysis and threat simulation.
+
+### 📂 Active Projects
+* Documenting weekly networking modules and practical labs to build muscle memory in Cisco IOS configurations.
+* Exploring the intersection of network engineering and security operations.
+
+---
+*"Building strong foundations, one module at a time."*
