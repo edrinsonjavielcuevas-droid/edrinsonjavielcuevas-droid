@@ -1,7 +1,7 @@
 # Edrinson J'C
 **Mathematics Undergraduate | Aspiring SOC Analyst | Linux Enthusiast**
 
-I build, break, and document networks. Coming from a background in mathematics, I approach cybersecurity with a strict focus on logic and fundamentals. I believe in extreme self-sufficiency—if I don't understand how a system works at its core, I lab it from scratch until I do. 
+I build, break, and document networks. Coming from a background in mathematics, I approach cybersecurity with a strict focus on logic and fundamentals. I believe in extreme self-sufficiency if I don't understand how a system works at its core, I lab it from scratch until I do. 
 
 Currently, my daily driver is Linux (Debian/Fedora), and my main goal is to bridge the gap between raw network engineering and defensive security operations.
 
